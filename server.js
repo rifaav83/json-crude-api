@@ -120,7 +120,7 @@ const server = http.createServer((req, res) => {
     fs.writeFileSync(DATA_FILE, JSON.stringify(users, null, 2));
 
     res.writeHead(200, { "Content-Type": "application/json" });
-    res.end(JSON.stringify({ message: "User deteled" }));
+    res.end(JSON.stringify({ message: "User deleted" }));
     return;
   }    
 
